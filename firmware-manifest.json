@@ -1,12 +1,13 @@
 {
   "manifestVersion": 2,
-  "version": "0.18.15",
+  "version": "0.19.2",
   "hardware": "REV0.1",
   "protocol": 6,
   "sourceProtocolMin": 5,
   "sourceProtocolMax": 6,
-  "size": 1209520,
-  "sha256": "60D5E7DB71BA26F75C29F2169A329261EE538C3C6C96B777362DEDA3C3BEF58A",
-  "url": "https://github.com/LordofRobots/CRx_Link_Releases/releases/download/v0.18.15/Battle-Core-0.18.15.bin",
-  "notes": "CRSF/ELRS input with shared safety and mode switching; channel-level safety diagnostics; ESC setup guidance; watchdog, recording and Setup draft reliability. Install app 1.60 first. CRSF uses UART0 exclusively; isolate receiver TX for USB flashing. Live radio/motor/electrical, power-loss rollback and signing qualification remain open."
+  "usbMaintenance": 1,
+  "size": 1239056,
+  "sha256": "CBAD3F0416127051FA38C754FEA2CCC45A012E7878F5F37296ADE319FE95A798",
+  "url": "https://github.com/LordofRobots/CRx_Link_Releases/releases/download/v0.19.2/Battle-Core-0.19.2.bin",
+  "notes": "CRSF CH1-CH16 visibility and assignments, Basic Arcade/Tank options, persistent app Disarm and guarded Rearm, exact-Core USB diagnostics and maintenance, and separated control/output services. Install app 1.62 first. Isolate receiver TX during USB use. Physical radio/motor/electrical, phone USB, rollback and signing qualification remain open."
 }
