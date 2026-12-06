@@ -1,13 +1,13 @@
 {
   "manifestVersion": 2,
-  "version": "0.19.2",
+  "version": "0.19.3",
   "hardware": "REV0.1",
   "protocol": 6,
-  "sourceProtocolMin": 5,
+  "sourceProtocolMin": 6,
   "sourceProtocolMax": 6,
   "usbMaintenance": 1,
-  "size": 1239056,
-  "sha256": "CBAD3F0416127051FA38C754FEA2CCC45A012E7878F5F37296ADE319FE95A798",
-  "url": "https://github.com/LordofRobots/CRx_Link_Releases/releases/download/v0.19.2/Battle-Core-0.19.2.bin",
-  "notes": "CRSF CH1-CH16 visibility and assignments, Basic Arcade/Tank options, persistent app Disarm and guarded Rearm, exact-Core USB diagnostics and maintenance, and separated control/output services. Install app 1.62 first. Isolate receiver TX during USB use. Physical radio/motor/electrical, phone USB, rollback and signing qualification remain open."
+  "size": 1236576,
+  "sha256": "F3567C40E3F93F5072F99EE36C46E53F6086F34C7571574AD1ABBDBC28C62854",
+  "url": "https://github.com/LordofRobots/CRx_Link_Releases/releases/download/v0.19.3/Combat-Core-0.19.3.bin",
+  "notes": "Fresh Combat Core milestone with CRx Link 1.63. Compatibility support starts here; no pre-milestone migration or old product/asset aliases. Install the app, clean USB-install pre-milestone Cores, then configure and pair afresh. Current controls, safety, ESC setup, sessions and USB maintenance remain. Compatible updates from this baseline retain settings. Physical/electrical, phone USB, rollback and production-signing qualification remain open."
 }
